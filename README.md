@@ -6,7 +6,8 @@
 Collection of physics simulations for the course *Physics in Video Games*, implemented in Processing (Java mode). Each sketch focuses on a different family of techniques: numerical integration, mass-spring systems, penalty-based contact and impulse-based rigid body collisions.
 
 ## Features
-**Projectile Motion and Numerical Integration** *(ProjectileMotion.pde)*
+### Projectile Motion and Numerical Integration 
+*(ProjectileMotion.pde)*
 * Cannon with adjustable angle and muzzle velocity, firing at a wall with a moving gap
 * Side-by-side comparison of integration methods on the same trajectory:
   * Analytical solution (ground truth)
@@ -20,7 +21,8 @@ Collection of physics simulations for the course *Physics in Video Games*, imple
  <img width="576" height="326" alt="Projectile Motion" src="https://github.com/user-attachments/assets/47901a64-8f35-4c79-8e31-f940b7a1cc98" />
 </p>
 
-**Symplectic Mass-Spring System** *(SymplecticMassSpringSystem.pde)*
+### Symplectic Mass-Spring System
+*(SymplecticMassSpringSystem.pde)*
 * Node-spring model with springs defined by node indices
 * Hooke spring forces and damping along the spring direction
 * Symplectic Euler integration (bounded energy error, stable at high stiffness)
@@ -29,7 +31,8 @@ Collection of physics simulations for the course *Physics in Video Games*, imple
  <img width="576" height="326" alt="Symplectic Mass-Spring System" src="https://github.com/user-attachments/assets/b94d44ee-4e3d-4b5b-a445-375454210edf" />
 </p>
 
-**Soft Body with Penalty Contact** *(SymplecticMassSpringPenaltyContact.pde)*
+### Soft Body with Penalty Contact
+*(SymplecticMassSpringPenaltyContact.pde)*
 * Spring-based deformable square with a diagonal brace
 * Penalty forces for contact with the ground and walls, based on penetration depth
 * Mouse interaction through a zero-rest-length spring attached to the grabbed node
@@ -38,7 +41,8 @@ Collection of physics simulations for the course *Physics in Video Games*, imple
  <img width="576" height="326" alt="Penalty Contact" src="https://github.com/user-attachments/assets/d29cd3f6-bb31-4e82-b392-fcd68e0907e4" />
 </p>
 
-**Rigid Body with Impulse-Based Collisions** *(RigidBoxSpringsImpulse.pde)*
+### Rigid Body with Impulse-Based Collisions 
+*(RigidBoxSpringsImpulse.pde)*
 * Rigid box with position, rotation, angular velocity, mass and inertia
 * Box suspended by four springs, with forces and torques accumulated on the body
 * Continuous collision detection with a ray-segment test between consecutive bullet positions, which avoids tunneling at high speed
