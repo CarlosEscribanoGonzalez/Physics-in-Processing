@@ -58,7 +58,7 @@ Collection of physics simulations for the course *Physics in Video Games*, imple
 ## Usage
 * Install [Processing](https://processing.org/download)
 * Open the `.pde` file of the sketch you want to run (the folder name must match the file name)
-* Press Run
+* Press **Run**
 * Controls:
   * Projectile sketch: Up/Down arrows change the cannon angle, Left/Right change the muzzle velocity, Enter fires
   * Soft body sketch: click and drag a node with the mouse
