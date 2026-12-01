@@ -1,6 +1,6 @@
 ## Project Information
 - **Creation date**: December 12, 2021
-- **Context:** Bachelor's Degree Project
+- **Context**: Bachelor's Degree Project
 
 ## Overview
 Collection of physics simulations for the course *Physics in Video Games*, implemented in [Processing (Java mode)](https://processing.org/). Each sketch focuses on a different family of techniques: numerical integration, mass-spring systems, penalty-based contact and impulse-based rigid body collisions.
