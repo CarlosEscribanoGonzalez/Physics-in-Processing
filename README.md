@@ -65,4 +65,4 @@ Collection of physics simulations for the course *Physics in Video Games*, imple
   * Rigid box sketch: Left/Right move the cannon, Enter fires
 
 ## Disclaimer
-I only implemented the physics simulation; input handling and variable declarations were provided by the professor
+I only implemented the physics simulation; input handling and variable declarations were provided by the professor.
