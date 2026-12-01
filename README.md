@@ -63,3 +63,6 @@ Collection of physics simulations for the course *Physics in Video Games*, imple
   * Projectile sketch: Up/Down arrows change the cannon angle, Left/Right change the muzzle velocity, Enter fires
   * Soft body sketch: click and drag a node with the mouse
   * Rigid box sketch: Left/Right move the cannon, Enter fires
+
+## Disclaimer
+I only implemented the physics simulation; input handling and variable declarations were provided by the professor
